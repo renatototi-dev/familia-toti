@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Família Toti</title>
 <meta name="description" content="A história da família Toti, da Toscana ao interior paulista.">
+<link rel="alternate" hreflang="pt-BR" href="https://renatototi-dev.github.io/familia-toti/">
+<link rel="alternate" hreflang="en" href="https://renatototi-dev.github.io/familia-toti/en/">
+<link rel="alternate" hreflang="it" href="https://renatototi-dev.github.io/familia-toti/it/">
+<link rel="alternate" hreflang="x-default" href="https://renatototi-dev.github.io/familia-toti/">
 <link rel="icon" type="image/webp" href="img/palma-timbre.webp">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap">
 <style>
@@ -34,7 +38,10 @@ header{background:var(--night);color:var(--onnight);border-bottom:6px solid var(
 .plate{width:100%;max-width:430px;justify-self:center;background:var(--plate);border-radius:200px 200px 12px 12px;padding:36px 24px 24px;text-align:center;border:2px solid #d9a53a}
 @media(max-width:760px){.hero{grid-template-columns:1fr;padding-block:40px;gap:28px}}
 </style>
-<nav aria-label="Capítulos"><div class="wrap"><a href="#rota">A ROTA</a><a href="#ferro">O FERRO</a><a href="#travessia">A TRAVESSIA</a><a href="#trilhos">OS TRILHOS</a><a href="#linhagem">LINHAGEM</a><a href="#brasao">BRASÃO</a><a href="#fontes">FONTES</a></div></nav>
+<style>
+.lang{margin-left:auto;display:flex;gap:12px}nav .lang a{color:var(--soft)}nav .lang a[aria-current]{color:var(--red);border-color:var(--gold)}
+</style>
+<nav aria-label="Capítulos"><div class="wrap"><a href="#rota">A ROTA</a><a href="#ferro">O FERRO</a><a href="#travessia">A TRAVESSIA</a><a href="#trilhos">OS TRILHOS</a><a href="#linhagem">LINHAGEM</a><a href="#brasao">BRASÃO</a><a href="#fontes">FONTES</a><span class="lang" aria-label="Idioma / Language / Lingua"><a href="./" hreflang="pt-BR" lang="pt-BR" aria-current="page">PT</a><a href="en/" hreflang="en" lang="en">EN</a><a href="it/" hreflang="it" lang="it">IT</a></span></div></nav>
 <header><div class="wrap hero">
 <div>
 <div class="kicker">TOSCANA · SÃO PAULO</div>
@@ -281,7 +288,7 @@ footer{background:var(--night);color:#f4efe0;text-align:center;padding:48px 20px
 <p class="dedica">Feito com amor pelos valores da nossa família e em honra de quem veio antes de nós.</p>
 <p class="credito">SITE CRIADO POR RENATO TOTI</p></footer>
 <script>
-(function(){var l=[].slice.call(document.querySelectorAll("nav a"));function m(){var c=null;l.forEach(function(a){var t=document.querySelector(a.getAttribute("href"));if(t&&t.getBoundingClientRect().top<160)c=a});l.forEach(function(a){a.classList.toggle("on",a===c)})}addEventListener("scroll",m,{passive:true});m()})();
+(function(){var l=[].slice.call(document.querySelectorAll('nav a[href^="#"]'));function m(){var c=null;l.forEach(function(a){var t=document.querySelector(a.getAttribute("href"));if(t&&t.getBoundingClientRect().top<160)c=a});l.forEach(function(a){a.classList.toggle("on",a===c)})}addEventListener("scroll",m,{passive:true});m()})();
 (function(){var d=document.getElementById("lb"),i=d.querySelector("img");document.querySelectorAll(".zoom").forEach(function(b){b.onclick=function(){var m=b.querySelector("img");i.src=m.src;i.alt=m.alt;d.showModal()}});d.onclick=function(e){if(e.target!==i)d.close()}})();
 (function(){var v="completo",pb=false,img=document.getElementById("arms"),bw=document.getElementById("b4"),n={completo:"completa",timbre:"com timbre",escudo:"somente escudo"};
 function draw(){img.src="img/"+v+(pb?"-pb":"-cor")+".webp";img.alt="Brasão Toti, versão "+n[v]+(pb?" em preto e branco":" colorida")}
